@@ -122,7 +122,7 @@ ZMACFLAGS = -P
 #	nroff -man -c -Tascii $< | colcrt - | cat -s > $*.txt
 
 .html.txt:
-	html2text -nobs -style pretty $< >$@
+	html2text -nobs $< >$@
 
 %.man.pdf: %.man
 	groff -man -Tpdf $< > $@
